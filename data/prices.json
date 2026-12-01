@@ -3702,5 +3702,21 @@
     "unit": "litre",
     "source": "ogra",
     "downloadId": "18756"
+  },
+  {
+    "effectiveDate": "2026-12-02",
+    "product": "High Speed Diesel (HSD)",
+    "pricePkr": 340.0,
+    "unit": "litre",
+    "source": "ogra",
+    "downloadId": "18802"
+  },
+  {
+    "effectiveDate": "2026-12-02",
+    "product": "Motor Spirit (Petrol)",
+    "pricePkr": 310.0,
+    "unit": "litre",
+    "source": "ogra",
+    "downloadId": "18802"
   }
 ]
