@@ -4,8 +4,8 @@ Official petrol, diesel, kerosene and LPG prices for Pakistan, parsed from the
 price notifications published by the **Oil and Gas Regulatory Authority
 (OGRA)** and updated within minutes of each new notification.
 
-Currently notified: **2026-12-04**.
-469 records in total.
+Currently notified: **2026-12-05**.
+472 records in total.
 
 Maintained by [OilPrices.pk](https://oilprices.pk). This repository is a mirror — the
 live API and documentation are at [https://oilprices.pk/fuel-price-api-pakistan](https://oilprices.pk/fuel-price-api-pakistan).
@@ -18,9 +18,9 @@ notifications only.
 
 | Product | Records | Earliest | Latest | Unit |
 | --- | ---: | --- | --- | --- |
-| Superior Kerosene Oil (SKO) | 223 | 2015-07-01 | 2026-11-28 | PKR/litre |
-| Motor Spirit (Petrol) | 96 | 2026-07-21 | 2026-12-04 | PKR/litre |
-| High Speed Diesel (HSD) | 94 | 2026-07-21 | 2026-12-04 | PKR/litre |
+| Superior Kerosene Oil (SKO) | 224 | 2015-07-01 | 2026-12-05 | PKR/litre |
+| Motor Spirit (Petrol) | 97 | 2026-07-21 | 2026-12-05 | PKR/litre |
+| High Speed Diesel (HSD) | 95 | 2026-07-21 | 2026-12-05 | PKR/litre |
 | Liquefied Petroleum Gas (LPG) | 56 | 2022-03-01 | 2026-11-01 | PKR/kg |
 
 ## Files

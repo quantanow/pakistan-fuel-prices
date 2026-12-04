@@ -1,9 +1,9 @@
 {
-  "effectiveDate": "2026-12-04",
+  "effectiveDate": "2026-12-05",
   "products": [
     {
       "product": "Superior Kerosene Oil (SKO)",
-      "pricePkr": 257.67,
+      "pricePkr": 260.0,
       "unit": "litre"
     },
     {
@@ -13,12 +13,12 @@
     },
     {
       "product": "High Speed Diesel (HSD)",
-      "pricePkr": 342.0,
+      "pricePkr": 341.0,
       "unit": "litre"
     },
     {
       "product": "Motor Spirit (Petrol)",
-      "pricePkr": 311.0,
+      "pricePkr": 313.0,
       "unit": "litre"
     }
   ]
