@@ -1,5 +1,5 @@
 {
-  "effectiveDate": "2026-12-05",
+  "effectiveDate": "2026-12-08",
   "products": [
     {
       "product": "Superior Kerosene Oil (SKO)",
@@ -18,7 +18,7 @@
     },
     {
       "product": "Motor Spirit (Petrol)",
-      "pricePkr": 313.0,
+      "pricePkr": 315.0,
       "unit": "litre"
     }
   ]
