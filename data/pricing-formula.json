@@ -8,7 +8,7 @@
     "omcMargin": 7.87,
     "dealerMargin": 9.98,
     "petroleumLevy": 80.0,
-    "petroleumLevyRefineryOffset": 15.61,
+    "petroleumLevyRefineryOffset": -15.61,
     "climateSupportLevy": 5.0,
     "roundingAdjustment": -0.05,
     "salesTax": 0.0,
