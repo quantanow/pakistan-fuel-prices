@@ -1,19 +1,19 @@
 {
   "petrol": {
-    "incidentals": 0.75,
-    "oceanLoss": 0.0,
-    "exchangeRateAdjustment": 1.08,
-    "customsDuty": 19.01,
+    "incidentals": 0.8,
+    "oceanLoss": -0.22,
+    "exchangeRateAdjustment": 0.94,
+    "customsDuty": 19.33,
     "ifem": 8.92,
     "omcMargin": 7.87,
     "dealerMargin": 9.98,
     "petroleumLevy": 80.0,
-    "petroleumLevyRefineryOffset": -15.61,
+    "petroleumLevyRefineryOffset": -15.25,
     "climateSupportLevy": 5.0,
-    "roundingAdjustment": -0.05,
+    "roundingAdjustment": -0.14,
     "salesTax": 0.0,
     "notifiedPrice": 315.0,
-    "premiumUsdBbl": 31.27,
+    "premiumUsdBbl": 30.59,
     "basis": "platts"
   },
   "diesel": {
@@ -27,14 +27,14 @@
     "petroleumLevy": 80.0,
     "petroleumLevyRefineryOffset": 0.0,
     "climateSupportLevy": 5.0,
-    "roundingAdjustment": 0.58,
+    "roundingAdjustment": -0.39,
     "salesTax": 0.0,
-    "notifiedPrice": 341.0,
+    "notifiedPrice": 337.0,
     "aramcoPremiumUsdBbl": -6.5,
     "freightAndInsuranceUsdBbl": 8.0,
-    "crackUsdBbl": 32.13,
+    "crackUsdBbl": 31.09,
     "basis": "crude-crack"
   },
-  "downloadId": "18984",
+  "downloadId": "19025",
   "sourceUrl": "https://www.ogra.org.pk/price-publications"
 }
