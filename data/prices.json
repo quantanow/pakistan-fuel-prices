@@ -3838,5 +3838,29 @@
     "unit": "litre",
     "source": "ogra",
     "downloadId": "19122"
+  },
+  {
+    "effectiveDate": "2026-12-12",
+    "product": "High Speed Diesel (HSD)",
+    "pricePkr": 328.0,
+    "unit": "litre",
+    "source": "ogra",
+    "downloadId": "19166"
+  },
+  {
+    "effectiveDate": "2026-12-12",
+    "product": "Motor Spirit (Petrol)",
+    "pricePkr": 313.0,
+    "unit": "litre",
+    "source": "ogra",
+    "downloadId": "19166"
+  },
+  {
+    "effectiveDate": "2026-12-12",
+    "product": "Superior Kerosene Oil (SKO)",
+    "pricePkr": 241.41,
+    "unit": "litre",
+    "source": "ogra",
+    "downloadId": "19168"
   }
 ]
