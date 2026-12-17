@@ -1,14 +1,6 @@
 {
   "dailyQuotes": [
     {
-      "date": "2026-12-03",
-      "petrolPlattsUsdBbl": 86.56,
-      "dieselPlattsUsdBbl": 121.39,
-      "usdPkr": 276.5,
-      "crudeUsdBbl": 87.92,
-      "brentUsdBbl": 92.94
-    },
-    {
       "date": "2026-12-04",
       "petrolPlattsUsdBbl": 83.02,
       "dieselPlattsUsdBbl": 114.81,
@@ -78,27 +70,27 @@
       "dieselPlattsUsdBbl": 99.0,
       "usdPkr": 276.36,
       "crudeUsdBbl": 78.99,
-      "brentUsdBbl": 84.8
+      "brentUsdBbl": 86.18
+    },
+    {
+      "date": "2026-12-17",
+      "petrolPlattsUsdBbl": 81.76,
+      "dieselPlattsUsdBbl": 105.33,
+      "usdPkr": 276.35,
+      "crudeUsdBbl": 82.73,
+      "brentUsdBbl": 87.63
     }
   ],
   "rollingAverage": {
-    "effectiveDate": "2026-12-17",
-    "petrolPlattsUsdBbl": 80.22714,
-    "dieselPlattsUsdBbl": 104.49571,
-    "usdPkr": 276.40889,
-    "crudeUsdBbl": 81.14357
+    "effectiveDate": "2026-12-18",
+    "petrolPlattsUsdBbl": 80.17714,
+    "dieselPlattsUsdBbl": 103.91143,
+    "usdPkr": 276.39347,
+    "crudeUsdBbl": 80.94857
   },
-  "downloadId": "19313",
+  "downloadId": "19363",
   "sourceUrl": "https://www.ogra.org.pk/platts-data",
   "recentBrentUsdBbl": [
-    {
-      "date": "2026-11-25",
-      "brentUsdBbl": 94.61
-    },
-    {
-      "date": "2026-11-26",
-      "brentUsdBbl": 91.73
-    },
     {
       "date": "2026-11-27",
       "brentUsdBbl": 95.44
@@ -114,6 +106,10 @@
     {
       "date": "2026-12-02",
       "brentUsdBbl": 95.33
+    },
+    {
+      "date": "2026-12-03",
+      "brentUsdBbl": 92.94
     }
   ]
 }
