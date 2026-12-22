@@ -1,22 +1,6 @@
 {
   "dailyQuotes": [
     {
-      "date": "2026-12-07",
-      "petrolPlattsUsdBbl": 83.76,
-      "dieselPlattsUsdBbl": 114.27,
-      "usdPkr": 276.46,
-      "crudeUsdBbl": 85.7,
-      "brentUsdBbl": 89.89
-    },
-    {
-      "date": "2026-12-08",
-      "petrolPlattsUsdBbl": 82.11,
-      "dieselPlattsUsdBbl": 109.42,
-      "usdPkr": 276.45,
-      "crudeUsdBbl": 84.1,
-      "brentUsdBbl": 90.75
-    },
-    {
       "date": "2026-12-09",
       "petrolPlattsUsdBbl": 82.5,
       "dieselPlattsUsdBbl": 109.89,
@@ -78,27 +62,35 @@
       "dieselPlattsUsdBbl": 104.46,
       "usdPkr": 276.31,
       "crudeUsdBbl": 83.71,
-      "brentUsdBbl": 87.97
+      "brentUsdBbl": 90.02
+    },
+    {
+      "date": "2026-12-21",
+      "petrolPlattsUsdBbl": 82.34,
+      "dieselPlattsUsdBbl": 102.98,
+      "usdPkr": 276.3,
+      "crudeUsdBbl": 83.51,
+      "brentUsdBbl": 90.61
+    },
+    {
+      "date": "2026-12-22",
+      "petrolPlattsUsdBbl": 83.58,
+      "dieselPlattsUsdBbl": 104.06,
+      "usdPkr": 276.3,
+      "crudeUsdBbl": 84.21,
+      "brentUsdBbl": 91.49
     }
   ],
   "rollingAverage": {
-    "effectiveDate": "2026-12-19",
-    "petrolPlattsUsdBbl": 80.20143,
-    "dieselPlattsUsdBbl": 103.13571,
-    "usdPkr": 276.37396,
-    "crudeUsdBbl": 80.80571
+    "effectiveDate": "2026-12-23",
+    "petrolPlattsUsdBbl": 80.91571,
+    "dieselPlattsUsdBbl": 102.48,
+    "usdPkr": 276.34279,
+    "crudeUsdBbl": 81.60714
   },
-  "downloadId": "19403",
+  "downloadId": "19505",
   "sourceUrl": "https://www.ogra.org.pk/platts-data",
   "recentBrentUsdBbl": [
-    {
-      "date": "2026-11-30",
-      "brentUsdBbl": 95.66
-    },
-    {
-      "date": "2026-12-01",
-      "brentUsdBbl": 94.79
-    },
     {
       "date": "2026-12-02",
       "brentUsdBbl": 95.33
@@ -110,6 +102,14 @@
     {
       "date": "2026-12-04",
       "brentUsdBbl": 91.63
+    },
+    {
+      "date": "2026-12-07",
+      "brentUsdBbl": 89.89
+    },
+    {
+      "date": "2026-12-08",
+      "brentUsdBbl": 90.75
     }
   ]
 }

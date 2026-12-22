@@ -10,9 +10,9 @@
     "petroleumLevy": 80.0,
     "petroleumLevyRefineryOffset": -11.44,
     "climateSupportLevy": 5.0,
-    "roundingAdjustment": 0.01,
+    "roundingAdjustment": -0.21,
     "salesTax": 0.0,
-    "notifiedPrice": 301.0,
+    "notifiedPrice": 302.0,
     "premiumUsdBbl": 23.72,
     "basis": "platts"
   },
@@ -27,14 +27,14 @@
     "petroleumLevy": 80.0,
     "petroleumLevyRefineryOffset": 0.0,
     "climateSupportLevy": 5.0,
-    "roundingAdjustment": -0.48,
+    "roundingAdjustment": -0.32,
     "salesTax": 0.0,
-    "notifiedPrice": 314.0,
+    "notifiedPrice": 313.0,
     "aramcoPremiumUsdBbl": -6.5,
     "freightAndInsuranceUsdBbl": 8.0,
-    "crackUsdBbl": 22.33,
+    "crackUsdBbl": 20.87,
     "basis": "crude-crack"
   },
-  "downloadId": "19402",
+  "downloadId": "19504",
   "sourceUrl": "https://www.ogra.org.pk/price-publications"
 }
