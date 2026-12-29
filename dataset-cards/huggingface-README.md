@@ -30,7 +30,7 @@ Regulatory Authority (OGRA)** and parsed from the price notification PDFs the
 regulator publishes. Updated within minutes of each new notification — and OGRA
 has been notifying close to daily.
 
-Currently notified: **2026-12-29**. 505 records in total.
+Currently notified: **2026-12-30**. 507 records in total.
 
 ## Coverage
 
@@ -41,8 +41,8 @@ notifications only.
 | Product | Records | Earliest | Latest | Unit |
 | --- | ---: | --- | --- | --- |
 | Superior Kerosene Oil (SKO) | 227 | 2015-07-01 | 2026-12-26 | PKR/litre |
-| Motor Spirit (Petrol) | 112 | 2026-07-21 | 2026-12-29 | PKR/litre |
-| High Speed Diesel (HSD) | 110 | 2026-07-21 | 2026-12-29 | PKR/litre |
+| Motor Spirit (Petrol) | 113 | 2026-07-21 | 2026-12-30 | PKR/litre |
+| High Speed Diesel (HSD) | 111 | 2026-07-21 | 2026-12-30 | PKR/litre |
 | Liquefied Petroleum Gas (LPG) | 56 | 2022-03-01 | 2026-11-01 | PKR/kg |
 
 ## Columns
