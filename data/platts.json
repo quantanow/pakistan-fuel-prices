@@ -78,7 +78,7 @@
       "dieselPlattsUsdBbl": 95.39,
       "usdPkr": 276.2,
       "crudeUsdBbl": 78.9,
-      "brentUsdBbl": 84.94
+      "brentUsdBbl": 87.03
     }
   ],
   "rollingAverage": {
@@ -91,10 +91,6 @@
   "downloadId": "19727",
   "sourceUrl": "https://www.ogra.org.pk/platts-data",
   "recentBrentUsdBbl": [
-    {
-      "date": "2026-12-09",
-      "brentUsdBbl": 89.7
-    },
     {
       "date": "2026-12-10",
       "brentUsdBbl": 90.18
@@ -110,6 +106,10 @@
     {
       "date": "2026-12-15",
       "brentUsdBbl": 83.17
+    },
+    {
+      "date": "2026-12-31",
+      "brentUsdBbl": 86.5
     }
   ]
 }
